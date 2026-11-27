@@ -1,0 +1,2 @@
+Pon aquí la build WebGL de Unity (index.html, Build/, TemplateData/).
+En Unity: Player Settings > Publishing Settings > Compression Format = Disabled si lo subes a GitHub Pages.

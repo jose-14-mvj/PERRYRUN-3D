@@ -117,7 +117,7 @@ nav ul{position:absolute;top:66px;left:0;right:0;flex-direction:column;backgroun
 @media(max-width:560px){.g3,.gal{grid-template-columns:1fr}.g5{grid-template-columns:1fr 1fr}.btn,.start{width:100%;justify-content:center}}
 
 /* ===== v2: efectos ===== */
-.hbg{position:absolute;inset:0;background:url(assets/captura-2.jpg) center/cover;opacity:.2;filter:blur(2px) saturate(.5);-webkit-mask-image:linear-gradient(#000 30%,transparent);mask-image:linear-gradient(#000 30%,transparent);transform:translateY(var(--py,0))}
+.hbg{position:absolute;inset:0;background:url(assets/captura-6.jpg) center/cover;opacity:.2;filter:blur(2px) saturate(.5);-webkit-mask-image:linear-gradient(#000 30%,transparent);mask-image:linear-gradient(#000 30%,transparent);transform:translateY(var(--py,0))}
 #cv{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:0}.hero{position:relative;z-index:1}
 .ret{overflow:hidden}.ret:after{content:"";position:absolute;left:0;right:0;height:35%;top:-40%;background:linear-gradient(transparent,rgba(43,196,189,.22),transparent);animation:sc 4.5s linear infinite;pointer-events:none;border-radius:24px}
 @keyframes sc{to{top:110%}}
@@ -287,9 +287,9 @@ body.dark #dk{opacity:1}header{z-index:80}
 
 <section id="trailer"><div class="w">
   <span class="et">Capítulo 6</span><h2>Tráiler y galería</h2>
-  <p class="baj">Mira el tráiler de 30 segundos con el juego real y revisa las capturas.</p>
+  <p class="baj">Mira el tráiler de 30 segundos y revisa 12 capturas del juego real.</p>
   <div class="vid"><video controls preload="metadata" poster="assets/poster.jpg" playsinline id="vd"><source src="assets/trailer.mp4" type="video/mp4"></video></div>
-  <div class="ac"><a class="btn s" href="assets/GDD_Agente_P.pdf" download>⬇ Descargar GDD (PDF)</a></div>
+  <div class="ac"><a class="btn s" href="assets/GDD_Final_Agente_P.pdf" download>⬇ Descargar GDD (PDF)</a></div>
   <div class="gal" id="gal"></div>
 </div></section>
 
@@ -339,7 +339,7 @@ Object.keys(E).forEach((k,i)=>{const b=document.createElement('button');b.textCo
 (function f(n){const t=((n-t0)/1000)%12;c.style.left=(t/12*100)+'%';
 const ap=t>=8,av=t>=7&&t<8;l.className='lst'+(ap?' ap':'');l.textContent=ap?'🌑 Apagón · solo luces de emergencia':av?'⚠️ Aviso: se va la luz':'💡 Luces encendidas';requestAnimationFrame(f)})(t0)})();
 // galería (usa assets/captura-1..4.jpg si existen)
-const CP=['Encuentra y recoge las firmas','Gadget de aturdimiento contra el robot','Robot aturdido: ¡escápate!','Apagón: solo luces de emergencia','Escapa por las escaleras','Explora el piso 4'];
+const CP=['Explora el piso 4 con W A S D','Una firma flotando sobre el escritorio','Recoge cada firma al acercarte','¡Firma recogida!','Apagón: luces rojas de emergencia','Evita a los centinelas','El robot te detecta con su cono de visión','Gadget de aturdimiento (Shift)','¡Robot aturdido! 3 s','Ciclo de luces: 8 s de luz y 4 s de apagón','Con 10/10 firmas: ¡escápate!','Escapa por las escaleras de emergencia'];
 $('gal').innerHTML=CP.map((t,i)=>`<figure><img src="assets/captura-${i+1}.jpg" alt="${t}" loading="lazy"><figcaption>${t}</figcaption></figure>`).join('');
 $('vd').addEventListener('error',()=>{},true);
 $('vd').querySelector('source').addEventListener('error',()=>{$('vd').outerHTML='<span>Agrega tu tráiler en assets/trailer.mp4</span>'});
